@@ -12,7 +12,7 @@ const app = express();
 // Allowed frontend URLs
 const allowedOrigins = (
   process.env.CLIENT_URL ||
-  "https://frontend-three-eosin-42.vercel.app,http://localhost:5173"
+  "https://frontend-three-eosin-42.vercel.app"
 )
   .split(",")
   .map((url) => url.trim());
